@@ -102,7 +102,7 @@ Cut four pieces of corrugated plastic (coroplast):
 ---
 
 #### Step 2: Score the piece
-![The paddle piece being scored using a razor blade.](assets/part1step2.png)
+![The paddle piece being scored using a razor blade.](assets/part1Step2.png)
 *The paddle piece being scored using a razor blade*
 
 Score (cut part way through) the Paddle (A) piece, along the short 4 inch side, 1 inch away from the edge.
