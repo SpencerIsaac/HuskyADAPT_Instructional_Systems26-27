@@ -146,6 +146,7 @@ Wrap the last inch of the tape around the non-scored edge.
 
 ---
 
+### Part 3: Assembling the switch
 #### Step 1: Audio jack attachment
 ![Tape over wire 1 on base A](assets/Part3Step1.jpeg)
 *Base A with wire 1 secured by tape*

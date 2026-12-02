@@ -13,7 +13,7 @@ Version 1. Last updated on 24 November 2026.
 <!-- YMCV key intro info -->
 # Introduction
 * The dice roller is a toy with a spinner inside that rolls dice and is activated with a press of one of four buttons. It can be used for playing all sorts of games including table top roleplaying games like Dungeons and Dragons, board games like Monopoly, and strategy games like Mahjong, among others. 
-* This adaptation guide explains how to adapt the functionality of any of the four buttons used to make the dice roll, so that they can be activated with the press of a singular, large button. 
+* This adaptation guide explains how to adapt the functionality of any of the four buttons used to make the dice roll, so that they can be activated with the press of an alternate switch. 
 
 <!-- KALM good standard inclusion -->
 > For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
@@ -29,7 +29,7 @@ Version 1. Last updated on 24 November 2026.
 | Light | Sound | Motion |
 |:---:|:---:|:---:|
 |💡|🔊|🔃|
-|❌|✅|✅|
+|❌|❌|✅|
 
 Pressing any of the four buttons on the dice roller makes the spinner inside to spin, causing the dice to roll and make a rattling sound.
 ## Adaption difficulty
@@ -157,7 +157,9 @@ Set up a well-ventilated workspace with a clear desk or workbench. Work near an 
 ### Step 2: Note the points marked in Fig. 1.2:
 <img src="assets/images/toy_notes.png" alt="Image of marked points of interest on top and bottom of toy" width=500/>
 
-*1.2: Top and bottom of the toy*  
+*1.2: Top and bottom of the toy*
+
+> ✏️ **Note**: If your toy comes with batteries, remove them. If not, just note the battery compartment location.
 
 - **Purple circles**: 4x buttons to activate the toy
 - **White triangles**: 3x base attachment screws
@@ -167,7 +169,7 @@ Set up a well-ventilated workspace with a clear desk or workbench. Work near an 
 
 ### Step 3: Assess the functionality of the toy. 
 
-Press all buttons (indicated by purple circles in Fig. 2.2), one by one, to assess the functionality of the toy. 
+Press all buttons (indicated by purple circles in Fig. 1.2), one by one, to assess the functionality of the toy. 
 
 > ✏️ **Note**: If the buttons do not activate the toy, you may need to open the battery compartment (refer to Fig 2.2) and insert or replace batteries.
 
@@ -191,7 +193,7 @@ Use the Phillips screwdriver to remove the 3 base attachment screws (refer to Fi
 
 Carefully remove the base from the toy body to expose its internal components.
 
-<img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="300"/>
+<img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="600"/>
 
 *2.2: The internal layout of the toy*
 
