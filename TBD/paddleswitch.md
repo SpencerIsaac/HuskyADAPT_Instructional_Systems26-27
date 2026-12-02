@@ -2,7 +2,7 @@
 
 Version 0.1.0 and 21 November 2026
 
-![Fully assembled paddle switch made of coroplast, conductive tape, double sided foam tap, and a universal jack](assets/finishedSwitch.png)
+![Fully assembled paddle switch made of coroplast, conductive tape, double sided foam tap, and a universal jack](assets/finishedSwitch.jpg)
 
 
 ## Introduction
@@ -81,7 +81,7 @@ Link out.
 ## Full procedure
 ### Part 1: Prepare the pieces
 #### Step 1: Cutting the pieces
-![Four pieces of cut coroplast needed for assembly of the paddle switch.](assets/part1Step1.png)
+![Four pieces of cut coroplast needed for assembly of the paddle switch.](assets/part1Step1.jpg)
 *The four pieces of cut coroplast needed for assembly of the paddle switch*
 
 Cut four pieces of corrugated plastic (coroplast):
@@ -102,7 +102,7 @@ Cut four pieces of corrugated plastic (coroplast):
 ---
 
 #### Step 2: Score the piece
-![The paddle piece being scored using a razor blade.](assets/part1Step2.png)
+![The paddle piece being scored using a razor blade.](assets/part1Step2.jpg)
 *The paddle piece being scored using a razor blade*
 
 Score (cut part way through) the Paddle (A) piece, along the short 4 inch side, 1 inch away from the edge.
