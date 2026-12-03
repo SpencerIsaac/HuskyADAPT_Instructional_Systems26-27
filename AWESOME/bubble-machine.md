@@ -1,6 +1,6 @@
 # How to Switch Adapt the Funrise Gazillion Bubbles Hurricane
 
-Version 2.0.0 | Last updated: 22 November 202
+Version 2.0.0 | Last updated: 22 November 2026
 
 ![Funrise Gazillion Bubbles Hurricane](bubbleimages/bubbleboxfront.JPG)
 
