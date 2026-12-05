@@ -49,11 +49,11 @@ Ex. This project requires beginner-level soldering and hand-tool usage; Advanced
     - [Part 2: Taping the pieces](#part-2-taping-the-pieces)
       - [Step 1: Prepare the Base (A)](#step-1-prepare-the-base-a)
       - [Step 2: Prepare the Paddle (B)](#step-2-prepare-the-paddle-b)
-    - [Part 3: Assembling the switch](#part-3-assembling-the-switch)
+  - [Part 3: Assembling the switch](#part-3-assembling-the-switch)
       - [Step 1: Audio jack attachment](#step-1-audio-jack-attachment)
-      - [Step 2:](#step-2)
-      - [Step 3:](#step-3)
-      - [Step 4:](#step-4)
+      - [Step 2: Secure shims on Base (A)](#step-2-secure-shims-on-base-a)
+      - [Step 3: Attach Paddle (B)](#step-3-attach-paddle-b)
+      - [Step 4: Secure wire 2](#step-4-secure-wire-2)
   - [Appendix](#appendix)
     - [Troubleshooting](#troubleshooting)
     - [FAQ](#faq)
@@ -148,32 +148,32 @@ Wrap the last inch of the tape around the non-scored edge.
 
 ### Part 3: Assembling the switch
 #### Step 1: Audio jack attachment
-![Tape over wire 1 on base A](assets/Part3Step1.jpeg)
-*Base A with wire 1 secured by tape*
+![Tape over wire 1 on Base (A)](assets/Part3Step1.jpeg)
+*Base (A) with wire 1 secured by tape*
 
 
 Place audio jack cable on foam tape:
-- Use 5 inch aluminum tape to secure wire 1 to Base A
+- Use 5 inch aluminum tape to secure wire 1 to Base (A)
 - Wire 1 should be attached along long edge
 
-#### Step 2: Secure shims on base A
-![Layers of foam tape and shims on base A](assets/Part3Step2.jpeg)
-*Foam tape secured shims on base A*
+#### Step 2: Secure shims on Base (A)
+![Layers of foam tape and shims on Base (A)](assets/Part3Step2.jpeg)
+*Foam tape secured shims on Base (A)*
 
-Use foam tape to secure shims on base A:
+Use foam tape to secure shims on Base (A):
 - Foam tape should connect layers
-- Shims should stack along short edge of base A
+- Shims should stack along short edge of Base (A)
 - Secure shims close to wire 1 but keep wire 2 out
  
- #### Step 3: Attach base B
- ![Base B secured on shims using foam tape](assets/Part3Step3.jpeg)
-*Base B secured with foam tape on shims*
+ #### Step 3: Attach Paddle (B)
+ ![Paddle (B) secured on shims using foam tape](assets/Part3Step3.jpeg)
+*Paddle (B) secured with foam tape on shims*
 
- Secure base B to foam tape on top of shims
+ Secure Paddle (B) to foam tape on top of shims
 -  Align front edges
 
 #### Step 4: Secure wire 2
-![Wire 2 secured on top of base B with aluminum tape](assets/Part3Step4.jpeg)
+![Wire 2 secured on top of Paddle (B) with aluminum tape](assets/Part3Step4.jpeg)
 *Wire 2 secured with aluminum tape*
 
 Tape wire 2 to top with aluminum tape
