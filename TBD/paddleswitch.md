@@ -73,7 +73,7 @@ To prevent injuries while using one of the many types of box cutters, consider t
 - **Put your other hand away** – You don't need to put your hand right by the blade when you cut. Put your hand far enough away and back to avoid cutting it.
 
 ## Tools and Setup
-Link out.
+![Image of conductive tape, audio jack, corrugated plastic, and foam tape.](assets/materials.jpg)
 
 <!-- Kept linear for screen reader convenience and less whitespace -->
 ## Full procedure
