@@ -21,8 +21,6 @@ Version 0.1.0 and 21 November 2026
 |-------|-------|--------|
 | strong_icon   | lightning_icon   | check_icon    |
 
-Sensory outputs involved in operation of the toy.
-
 ### Adaption difficulty
 **Difficulty 1/3: Beginner-friendly**
 
@@ -74,7 +72,7 @@ To prevent injuries while using one of the many types of box cutters, consider t
 - **Keep your thumb away** – It's tempting to put your thumb right by the blade when you cut since you get better balance, but don't put your thumb anywhere near the blade. 
 - **Put your other hand away** – You don't need to put your hand right by the blade when you cut. Put your hand far enough away and back to avoid cutting it.
 
-## Tools and setup
+## Tools and Setup
 Link out.
 
 <!-- Kept linear for screen reader convenience and less whitespace -->
