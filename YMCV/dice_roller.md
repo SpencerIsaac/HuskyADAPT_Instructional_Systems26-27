@@ -131,11 +131,7 @@ This adaptation requires the use of a soldering iron and drill.
 
 ## Setup
 
-<figure>
-    <img src="assets/images/JPEG%20conversions/soldering_equipment_4.jpeg" alt="Image of soldering setup" width="300"/>
-    <figcaption>Example setup</figcaption>
-</figure>
-
+<img src="assets/images/JPEG%20conversions/soldering_equipment_4.jpeg" alt="Image of soldering setup" width="300"/>
 
 Set up a well-ventilated workspace with a clear desk or workbench. Work near an open window, outdoors, or under a vent hood or fume extractor. Plug the soldering iron in, set it on the stand, and ensure it is easy to reach.
 
@@ -159,11 +155,11 @@ Set up a well-ventilated workspace with a clear desk or workbench. Work near an 
 
 *1.2: Top and bottom of the toy*
 
-> ✏️ **Note**: If your toy comes with batteries, remove them. If not, just note the battery compartment location.
-
 - **Purple circles**: 4x buttons to activate the toy
 - **White triangles**: 3x base attachment screws
 - **Yellow Rectangle**: 1x battery compartment
+
+> ✏️ **Note**: If your toy comes with batteries, remove them. If not, just note the battery compartment location.
 
 ---
 
@@ -180,16 +176,18 @@ Press all buttons (indicated by purple circles in Fig. 1.2), one by one, to asse
 <!-- Many teams used the quotation function for visual callouts (slay) -->
 <!-- YMCV provided emojis! -->
 
-### Step 1: Remove the base attachment screws
+### Step 1: Remove the domed cover of the toy and flip it over to access the bottom 
+
+### Step 2: Remove the base attachment screws
 Use the Phillips screwdriver to remove the 3 base attachment screws (refer to Fig. 1.2 for their positions)
 
 <img src="assets/images/JPEG%20conversions/opening_bottom_1.jpeg" alt="Image of opening bottom using screwdriver" width="300"/>
 
 *2.1: Opening the bottom of the toy using a screwdriver*
 
-> 💡 **Tip**: Store the removed screws in a safe place, like a small cup, so as not to lose them while adapting the toy.
+> 💡 **Tip**: Store the removed screws in a safe place, like a small cup, so you don't lose them while adapting the toy.
 
-### Step 2: Remove the base of the toy
+### Step 3: Remove the base of the toy
 
 Carefully remove the base from the toy body to expose its internal components.
 
@@ -197,7 +195,7 @@ Carefully remove the base from the toy body to expose its internal components.
 
 *2.2: The internal layout of the toy*
 
-### Step 3: Test activation points
+### Step 4: Test activation points
 > ✏️ **Note**: Unlike many toys, this dice roller does not route these connections through a circuit board.
 
 This dice roller has connection points where wires connect to components. Identify all 4 black and red wire pairs that share the same connection point. Each pair corresponds to a button.
@@ -211,7 +209,7 @@ To test activation points, briefly bridge the black and red points in its pair w
 
 *2.4: Test activation points by using a test wire*
 
-### Step 4: Identify the two pins you wish to connect.
+### Step 5: Identify the two pins you wish to connect.
 This would correspond to the next part of the manual where you make space for the new switch.
 
 ---
