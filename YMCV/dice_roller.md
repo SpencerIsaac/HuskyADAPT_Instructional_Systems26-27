@@ -133,7 +133,7 @@ This adaptation requires the use of a soldering iron and drill.
 
 <img src="assets/images/JPEG%20conversions/soldering_equipment_4.jpeg" alt="Image of soldering setup" width="300"/>
 
-**Example setup**
+*Example setup*
 
 Set up a well-ventilated workspace with a clear desk or workbench. Work near an open window, outdoors, or under a vent hood or fume extractor. Plug the soldering iron in, set it on the stand, and ensure it is easy to reach.
 
