@@ -215,8 +215,8 @@ When drilling:
 
 *Figure 7. Completed audio jack cable connection.*
 
-- Thread the audio jack cable wire through the hole made in [Part 3](#part-3-making-space-for-the-new-switch).
-- Solder the wires to the two connection points marked in [Step 4.1](#41-identifying-the-switch-connection)
+1. Thread the audio jack cable wire through the hole made in [Part 3](#part-3-making-space-for-the-new-switch).
+2. Solder the wires to the two connection points marked in [Step 4.1](#41-identifying-the-switch-connection).
 
 > **Note:** Never solder when the batteries are still in the toy.
 
