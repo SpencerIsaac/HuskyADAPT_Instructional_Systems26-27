@@ -220,10 +220,12 @@ If the switch is not working check the following:
 
 ### FAQ
   -  How do I know where to put the switch once it is connected to the device?
-  Ensure that the wire does not interfere with the function of the device. Try out different locations around the device to optimize user comfortability.
+    
+     Ensure that the wire does not interfere with the function of the device. Try out different locations around the device to optimize user comfortability.
   You can also add non-slip materials or mounting velcro to the bottom of the switch.
   - How does the switch work?
-  When it is not pressed, the switch is an open circuit. Then, when the two points of conductive tape come into contact, the circuit is completed, allowing the device to function.
+    
+    When it is not pressed, the switch is an open circuit. Then, when the two points of conductive tape come into contact, the circuit is completed, allowing the device to function.
 
 ### Acknowledgements
 - https://miahoffmannd.github.io/switchkit/Switches
