@@ -53,7 +53,7 @@ Compared with other toy adaptations, this one has an average level of difficulty
  - [Part 1: Preparing the toy](#part-1-preparing-the-toy)
     - [Step 1: Remove the toy from the package](#step-1-remove-the-toy-from-the-package)
     - [Step 2: Test the toy's original functions](#step-2-test-the-toys-original-functions)
-  - [Part 2: Understanding the wiring](#part-2-understanding-the-circuit-board)
+  - [Part 2: Understanding the wiring](#part-2-understanding-the-wiring)
   - [Part 3: Making space for the new switch](#part-3-making-space-for-the-new-switch)
   - [Part 4: Soldering](#part-4-soldering)
     - [4.1: Identifying the switch connection](#41-identifying-the-switch-connection)
@@ -252,7 +252,7 @@ Use the following table to document common issues encountered during testing.
 |---|---|
 | Toy does not turn on. | Battery compartment and original activation circuit. |
 | External switch does not activate the toy. | Audio jack cable and external switch connection. |
-| Original button does not function. | Original button connections. |
+| Original switch no longer works. | Original button connections. |
 | Bubble mechanism does not operate. | Motorized mechanism and internal connections. |
 | Audio jack is loose. | Audio jack placement and enclosure. |
 
@@ -276,7 +276,7 @@ The intended adaptation preserves the original button functionality. Confirm thi
 
 **What power source does the toy use?**
 
-The toy uses four AA batteries.
+The toy uses six AA batteries.
 
 ### Resources
 
