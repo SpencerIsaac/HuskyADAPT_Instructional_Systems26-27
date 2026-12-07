@@ -183,7 +183,7 @@ When drilling:
 
 ### Part 3: Making space for the new switch
 
-![Proposed audio jack location on the toy enclosure](bubbleimages/bubblesdrillinghole2.0.JPG)
+![Proposed audio jack location on the toy enclosure](bubbleimages/bubblesdrillinghole2.0.png)
 
 *Figure 5. Proposed location for the audio jack connection.*
 
