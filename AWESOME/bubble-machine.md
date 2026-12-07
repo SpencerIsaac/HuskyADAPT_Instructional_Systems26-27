@@ -8,7 +8,7 @@ Version 2.0.0 | Last updated: 22 November 2026
 
 The Funrise Gazillion Bubbles Hurricane is a battery-operated toy that uses a motorized mechanism to produce bubbles.
 
-This adaptation guide explains how to modify the bubble machine to support an external adaptive switch. The modification provides an alternative way to activate the toy while retaining its original functionality.
+This adaptation guide explains how to modify the bubble machine to support an external adaptive switch. Users can then use this switch or the original button to activate the bubble blower.
 
 > For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
 
@@ -31,12 +31,6 @@ The following table identifies the sensory outputs involved in operating the toy
 | Light | Sound | Motion |
 |:---:|:---:|:---:|
 | [ ] | [x] | [ ] |
-
-### Adaptation difficulty
-
-**Difficulty 2/3: Intermediate**
-
-This project involves modifying the toy's existing electrical circuit and adding an external switch connection. Previous experience with basic electronics and soldering is recommended. An experienced adult should supervise modifications involving electrical tools and components.
 
 ### Table of contents
 
@@ -160,7 +154,6 @@ When drilling:
 
 - Document the appearance and location of the original switch.
 - Test how the original switch activates the toy.
-- Document the toy's original operation.
 
 > **Note:** Document whether the original button activates continuous operation or requires repeated interaction.
 
@@ -248,12 +241,9 @@ Document the electrical modification that connects the external switch to the to
 Complete the following checks:
 
 - [ ] The original button functions as intended.
-- [ ] The external switch activates the toy.
-- [ ] The bubble-blowing mechanism operates correctly.
+- [ ] The external switch activates the toy and operates the bubble-blowing mechanism correctly.
 - [ ] The audio jack connection remains secure.
-- [ ] The electrical components are properly enclosed.
-- [ ] The toy case is securely reassembled.
-- [ ] The toy operates without obstruction.
+- [ ] The toy is securely reassembled with all electrical components enclosed.
 
 > **Note:** Verify the electrical connections against the actual circuit before testing the adapted toy.
 
