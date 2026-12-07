@@ -26,7 +26,7 @@ This adaptation guide explains how to modify the bubble machine to support an ex
 
 ### Toy features
 
-The following table identifies the sensory outputs involved in operating the toy. Confirm each feature by testing the physical toy.
+The following table identifies the sensory outputs involved in operating the toy.
 
 | Light | Sound | Motion |
 |:---:|:---:|:---:|
