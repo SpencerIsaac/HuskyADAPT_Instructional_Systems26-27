@@ -6,9 +6,12 @@ Version 2.1.0 | Last updated: 7 December 2026
 
 ## Introduction
 
-The Funrise Gazillion Bubbles Hurricane is a battery-operated toy that uses a motorized mechanism to produce bubbles.
+The Funrise Gazillion Bubbles Hurricane is a battery-operated toy that blows bubbles. A motor spins a wheel of bubble wands, and a fan blows air through the wands to make bubbles.
 
-This adaptation guide explains how to modify the bubble machine to support an external adaptive switch. Users can then use this switch or the original button to activate the bubble blower.
+This adaptation guide explains how to modify the bubble machine to support an external adaptive switch. Users can then use this switch or the original switch to activate the bubble blower.
+
+> For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
+
 
 > For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
 
