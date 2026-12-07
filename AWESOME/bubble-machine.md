@@ -53,7 +53,7 @@ Compared with other toy adaptations, this one has an average level of difficulty
  - [Part 1: Preparing the toy](#part-1-preparing-the-toy)
     - [Step 1: Remove the toy from the package](#step-1-remove-the-toy-from-the-package)
     - [Step 2: Test the toy's original functions](#step-2-test-the-toys-original-functions)
-  - [Part 2: Understanding the circuit board](#part-2-understanding-the-circuit-board)
+  - [Part 2: Understanding the wiring](#part-2-understanding-the-circuit-board)
   - [Part 3: Making space for the new switch](#part-3-making-space-for-the-new-switch)
   - [Part 4: Soldering](#part-4-soldering)
     - [4.1: Identifying the switch connection](#41-identifying-the-switch-connection)
@@ -164,18 +164,15 @@ When drilling:
 
 ---
 
-### Part 2: Understanding the circuit board
+### Part 2: Understanding the wiring
 
 ![Internal wiring of the Funrise Gazillion Bubbles Hurricane](bubbleimages/bubbleswiring.JPG)
 
-*Figure 4. Internal wiring and original activation circuit.*
+*Figure 4. Internal wiring and original switch.*
 
 1. Unscrew the battery compartment using the triangle driver.
-2. Find the following parts, which are referenced later:
-   - Original switch connections
-   - Main circuit points responsible for activation
-   - Audio jack connection points
-3. Use a test wire to determine how to activate the toy.
+2. Find the original switch. The two terminals with orange wires are where you will connect the audio jack.
+3. With the batteries in and the original switch off, touch both terminals with a test wire. The bubble blower should turn on.
 
 > **Note:** Check that the wiring inside your toy matches Figure 4.
 
