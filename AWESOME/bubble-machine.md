@@ -30,7 +30,7 @@ The following table identifies the sensory outputs involved in operating the toy
 
 | Light | Sound | Motion |
 |:---:|:---:|:---:|
-| [ ] | [x] | [ ] |
+| [ ] | [x] | [x] |
 
 ### Table of contents
 
