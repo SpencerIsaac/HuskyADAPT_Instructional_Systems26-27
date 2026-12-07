@@ -74,6 +74,15 @@ To prevent injuries while using one of the many types of box cutters, consider t
 
 ## Tools and Setup
 ![Image of conductive tape, audio jack, corrugated plastic, and foam tape.](assets/materials.jpg)
+![Image of a pair of scissors.](assets/scissors.jpg)
+![Image of a box cutter.](assets/boxcutter.jpg)
+
+- Conductive tape
+- Audio jack
+- Corrugated plastic
+- Foam tape
+- Scissors
+- Box cutter
 
 <!-- Kept linear for screen reader convenience and less whitespace -->
 ## Full procedure
