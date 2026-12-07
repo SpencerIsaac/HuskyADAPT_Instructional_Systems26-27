@@ -11,17 +11,17 @@ Version 0.1.0 and 21 November 2026
 
 > For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
 
-### Device details
+### Device Details
 - **Name**: Paddle Switch
 - **Original Creator**: [Mia Hoffman](https://miahoffmannd.github.io/)
 - **Link**: [https://miahoffmannd.github.io/switchkit/Switches](https://miahoffmannd.github.io/switchkit/Switches)
 
-### Device features
-| Durable | Fast to Build | Works with any switch toy adaptation or input device |
+### Device Features
+| Durable | Fast to build | Works with any switch toy adaptation or input device |
 |-------|-------|--------|
-| strong_icon   | lightning_icon   | check_icon    |
+<!--| strong_icon   | lightning_icon   | check_icon    |-->
 
-### Adaption difficulty
+### Adaption Difficulty
 **Difficulty 1/3: Beginner-friendly**
 
 Complexity level of adaptation and description of prior experience required.
@@ -30,7 +30,7 @@ Ex. This project requires beginner-level soldering and hand-tool usage; Advanced
 <!-- Linky like AWESOME -->
 <!-- Phrased for SEO/AEO/GEO -->
 <!-- https://marketplace.visualstudio.com/items?itemName=huntertran.auto-markdown-toc -->
-## Table of contents
+## Table of Contents
 - [How to Build a Paddle Switch](#how-to-build-a-paddle-switch)
   - [Introduction](#introduction)
     - [Device details](#device-details)
@@ -60,7 +60,7 @@ Ex. This project requires beginner-level soldering and hand-tool usage; Advanced
     - [Acknowledgements](#acknowledgements)
     - [About HuskyADAPT and Instructional Systems](#about-huskyadapt-and-instructional-systems)
 
-## Safety precautions
+## Safety Precautions
 <!-- https://facilities.uw.edu/partner-resources/files/media/box-cutter-safety.pdf -->
 This build requires the use of a box cutter.
 
@@ -98,7 +98,7 @@ The general procedure for toy adaptation is as follows:
 5. Test the switch.
 
 <!-- Kept linear for screen reader convenience and less whitespace -->
-## Full procedure
+## Full Procedure
 ### Part 1: Prepare the pieces
 #### Step 1: Cutting the pieces
 ![Four pieces of cut coroplast needed for assembly of the paddle switch.](assets/part1Step1.jpeg)
@@ -121,15 +121,15 @@ Cut four pieces of corrugated plastic (coroplast):
 
 ---
 
-#### Step 2: Score the piece
-![The paddle piece being scored using a razor blade.](assets/part1Step2.jpeg)
-*The paddle piece being scored using a razor blade*
+#### Step 2: Score the Piece
+![The paddle piece being scored using a box cutter.](assets/part1Step2.jpeg)
+*The paddle piece being scored using a box cutter*
 
 Score (cut part way through) the Paddle (A) piece, along the short 4 inch side, 1 inch away from the edge.
 
 ---
 
-### Part 2: Taping the pieces
+### Part 2: Taping the Pieces
 #### Step 1: Prepare the Base (A)
 ![The base piece with foam tape attached to the center with its edge touching the short side.](assets/part2_foamtape.jpg)
 *Foam tape on the base piece*
@@ -166,8 +166,8 @@ Wrap the last inch of the tape around the non-scored edge.
 
 ---
 
-### Part 3: Assembling the switch
-#### Step 1: Audio jack attachment
+### Part 3: Assembling the Switch
+#### Step 1: Audio Jack Attachment
 ![Tape over wire 1 on Base (A)](assets/Part3Step1.jpeg)
 *Base (A) with wire 1 secured by tape*
 
@@ -176,7 +176,7 @@ Place audio jack cable on foam tape:
 - Use 5 inch aluminum tape to secure wire 1 to Base (A)
 - Wire 1 should be attached along long edge
 
-#### Step 2: Secure shims on Base (A)
+#### Step 2: Secure Shims on Base (A)
 ![Layers of foam tape and shims on Base (A)](assets/Part3Step2.jpeg)
 *Foam tape secured shims on Base (A)*
 
@@ -192,7 +192,7 @@ Use foam tape to secure shims on Base (A):
  Secure Paddle (B) to foam tape on top of shims
 -  Align front edges
 
-#### Step 4: Secure wire 2
+#### Step 4: Secure Wire 2
 ![Wire 2 secured on top of Paddle (B) with aluminum tape](assets/Part3Step4.jpeg)
 *Wire 2 secured with aluminum tape*
 
