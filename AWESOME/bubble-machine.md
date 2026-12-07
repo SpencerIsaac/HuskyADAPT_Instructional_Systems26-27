@@ -2,7 +2,7 @@
 
 Version 2.1.0 | Last updated: 7 December 2026
 
-![Funrise Gazillion Bubbles Hurricane](bubbleimages/bubbleboxfront.JPG)
+![Funrise Gazillion Bubbles Hurricane](bubbleimages/bubblescompleted.JPG)
 
 ## Introduction
 
