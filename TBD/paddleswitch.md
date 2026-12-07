@@ -36,22 +36,23 @@ Ex. This project requires beginner-level soldering and hand-tool usage; Advanced
     - [Device details](#device-details)
     - [Device features](#device-features)
     - [Adaption difficulty](#adaption-difficulty)
-  - [Table of contents](#table-of-contents)
+  - [Table of Contents](#table-of-contents)
   <!-- - [General procedure](#general-procedure) -->
-  - [Safety precautions](#safety-precautions)
-  - [Tools and setup](#tools-and-setup)
-  - [Full procedure](#full-procedure)
-    - [Part 1: Prepare the pieces](#part-1-prepare-the-pieces)
-      - [Step 1: Cutting the pieces](#step-1-cutting-the-pieces)
-      - [Step 2: Score the piece](#step-2-score-the-piece)
-    - [Part 2: Taping the pieces](#part-2-taping-the-pieces)
+  - [Safety Precautions](#safety-precautions)
+  - [Tools and Setup](#tools-and-setup)
+  - [General Procedure](#general-procedure)
+  - [Full Procedure](#full-procedure)
+    - [Part 1: Prepare the Pieces](#part-1-prepare-the-pieces)
+      - [Step 1: Cutting the Pieces](#step-1-cutting-the-pieces)
+      - [Step 2: Score the Piece](#step-2-score-the-piece)
+    - [Part 2: Taping the Pieces](#part-2-taping-the-pieces)
       - [Step 1: Prepare the Base (A)](#step-1-prepare-the-base-a)
       - [Step 2: Prepare the Paddle (B)](#step-2-prepare-the-paddle-b)
-  - [Part 3: Assembling the switch](#part-3-assembling-the-switch)
-      - [Step 1: Audio jack attachment](#step-1-audio-jack-attachment)
-      - [Step 2: Secure shims on Base (A)](#step-2-secure-shims-on-base-a)
+  - [Part 3: Assembling the Switch](#part-3-assembling-the-switch)
+      - [Step 1: Audio Jack Attachment](#step-1-audio-jack-attachment)
+      - [Step 2: Secure Shims on Base (A)](#step-2-secure-shims-on-base-a)
       - [Step 3: Attach Paddle (B)](#step-3-attach-paddle-b)
-      - [Step 4: Secure wire 2](#step-4-secure-wire-2)
+      - [Step 4: Secure Wire 2](#step-4-secure-wire-2)
   - [Appendix](#appendix)
     - [Troubleshooting](#troubleshooting)
     - [FAQ](#faq)
@@ -73,9 +74,13 @@ To prevent injuries while using one of the many types of box cutters, consider t
 - **Put your other hand away** – You don't need to put your hand right by the blade when you cut. Put your hand far enough away and back to avoid cutting it.
 
 ## Tools and Setup
-![Image of conductive tape, audio jack, corrugated plastic, and foam tape.](assets/materials.jpg)
-![Image of a pair of scissors.](assets/scissors.jpg)
-![Image of a box cutter.](assets/boxcutter.jpg)
+<table>
+  <tr>
+    <td><img src="assets/materials.jpg" width="800" alt="Image of conductive tape, audio jack, corrugated plastic, and foam tape."></td>
+    <td><img src="assets/scissors.jpg" width="300" alt="Image of scissors.">
+    <img src="assets/boxcutter.jpg" width="300" alt="Image of a box cutter."></td>
+  </tr>
+</table>
 
 - Conductive tape
 - Audio jack
@@ -83,6 +88,14 @@ To prevent injuries while using one of the many types of box cutters, consider t
 - Foam tape
 - Scissors
 - Box cutter
+
+## General Procedure
+The general procedure for toy adaptation is as follows:
+1. Cut and score the pieces of corrugated plastic.
+2. Install conductive tape and foam tape onto the pieces of corrugated plastic.
+3. Attach the audio jack.
+4. Attach the pieces together.
+5. Test the switch.
 
 <!-- Kept linear for screen reader convenience and less whitespace -->
 ## Full procedure
