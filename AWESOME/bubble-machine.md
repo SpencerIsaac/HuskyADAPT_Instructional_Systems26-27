@@ -12,9 +12,6 @@ This adaptation guide explains how to modify the bubble machine to support an ex
 
 > For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
 
-
-> For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
-
 ### Toy details
 
 | **Detail** | **Information** |
