@@ -32,6 +32,12 @@ The following table identifies the sensory outputs involved in operating the toy
 |:---:|:---:|:---:|
 | [ ] | [x] | [x] |
 
+### Adaptation difficulty
+
+<!-- TODO: The rating is provisional until the toy adaptation leads define the 1/3, 2/3, and 3/3 levels. -->
+**Difficulty 2/3: Intermediate**
+
+Compared with other toy adaptations, this one has an average level of difficulty. It requires a triangle driver to open the toy, drilling one hole, and soldering two connections.
 ### Table of contents
 
 - [Introduction](#introduction)
