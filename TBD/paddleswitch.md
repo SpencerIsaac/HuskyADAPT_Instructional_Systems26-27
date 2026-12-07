@@ -190,13 +190,18 @@ Tape wire 2 to top with aluminum tape
 ## Appendix
 
 ### Troubleshooting
-Link out.
+If the switch is not working check the following:
+  - The alumninum tape on the top of the switch fully contacts the aluminum tape on the bottom of the switch.
+  - The stripped part of the wires fully contacts the alumninum tape.
+  - When you straighten the Paddle, there is a small raised edge of aluminum tape where the scored line is (see page 9).
+  - The audio jack is inserted firmly into the device.
 
 ### FAQ
-Link out.
-
-### Resources
-- List of links?
+  -  How do I know where to put the switch once it is connected to the device?
+  Ensure that the wire does not interfere with the function of the device. Try out different locations around the device to optimize user comfortability.
+  You can also add non-slip materials or mounting velcro to the bottom of the switch.
+  - How does the switch work?
+  When it is not pressed, the switch is an open circuit. Then, when the two points of conductive tape come into contact, the circuit is completed, allowing the device to function.
 
 ### Acknowledgements
 - https://miahoffmannd.github.io/switchkit/Switches
