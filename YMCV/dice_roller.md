@@ -362,7 +362,7 @@ If the toy fails to activate, refer to [troubleshooting for failed toy activatio
 
 ***
 
-### Step 7: Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
+### Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
 
 <img src="assets/images/JPEG%20conversions/button_press_&_dice_6.jpeg" alt="Working switch adapted dice roller" width="300"/>
 
