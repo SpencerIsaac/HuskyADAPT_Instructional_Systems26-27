@@ -191,7 +191,7 @@ Use the Phillips screwdriver to remove the 3 base attachment screws (refer to Fi
 
 ### Step 3: Remove the base of the toy
 
-Carefully remove the base from the toy body to expose its internal components.
+Carefully remove the bottom plate from the base to expose its internal components.
 
 <img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="600"/>
 
@@ -200,7 +200,7 @@ Carefully remove the base from the toy body to expose its internal components.
 ### Step 4: Test activation points
 > ✏️ **Note**: Unlike many toys, this dice roller does not route these connections through a circuit board.
 
-This dice roller has connection points where wires connect to components. Identify all 4 black and red wire pairs that share the same connection point. Each pair corresponds to a button.
+Instead of a circuit board, this dice roller has wires directly connected to components. Identify all 4 black and red wire pairs that share the same connection point. Each pair corresponds to a button.
 
 <!-- Insert image pointing out connection points, and example of black and red pair. -->
 *2.3: Location of 4 black and red wire pairs that connect to components*
@@ -220,10 +220,10 @@ This would correspond to the next part of the manual where you make space for th
 
 ### Step 1: Find a suitable location for the headphone jack cable
 
-The adapted toy will have a headphone jack with its leads soldered to the activation points of the toy (refer to [Part 2](#part-2-understanding-the-circuitry)) that connects to a switch. 
+The adapted toy will have an external audio jack to connect to an alternative switch. The audio jack will have its leads soldered to the internal activation points identified in [Part 2](#part-2-understanding-the-circuitry).
 
 This means that you will need to drill a hole in the toy and thread the headphone jack cable through it. 
-Identify a good spot to drill through (the placement of the cable must not disturb the toy’s circuitry and functionality)
+Identify a good spot to drill through (the placement of the cable must not disturb the toy’s circuitry and functionality).
 
 When choosing a suitable location to drill, make sure that:
 
@@ -240,8 +240,7 @@ Refer to Fig. 3.1 for possible drilling locations and mark your selected spot.
 - **Yellow triangle**: Our drilled spot
 - **Blue ovals**: Viable drilling spots
 
-> 💡 **Tip**: Inspect both the inside and outside of the toy casing before selecting a drilling location.
-
+> 💡 **Tip**: Check both the inside and outside of the toy shell before drilling so you don't hit internal wires or components, and ensure the external switch jack has plenty of clearance.
 
 ### Step 2: Use the electric drill to open up a hole at your determined spot
 
