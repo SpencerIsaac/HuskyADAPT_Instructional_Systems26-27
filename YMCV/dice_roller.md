@@ -165,7 +165,7 @@ Set up a well-ventilated workspace with a clear desk or workbench. Work near an 
 
 ---
 
-### Step 3: Assess the functionality of the toy. 
+### Step 3: Assess the functionality of the toy
 
 Press all buttons (indicated by purple circles in Fig. 1.2), one by one, to assess the functionality of the toy. 
 
@@ -255,7 +255,7 @@ Position the drill perpendicular to the toy casing and apply gentle, steady pres
 Remove any loose plastic debris and smooth any sharp edges around the hole to prevent damage to the cable.
 
 
-### Step 3: Thread the headphone jack cable through the hole you just created. 
+### Step 3: Thread the headphone jack cable through the hole you just created
 
 Feed the exposed wire ends (leads) through the hole from the outside of the toy. 
 Keep the headphone jack on the outside so that it remains accessible for connecting an external switch.
@@ -266,7 +266,7 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 *3.3: Threading the headphone jack cable through the newly created hole*
 
-### Step 4: Ensure that the headphone jack cable doesn't get ripped out.
+### Step 4: Ensure that the headphone jack cable doesn't get ripped out
 
 1. Wrap a zip tie around the headphone jack cable on the inside of the toy, near the drilled hole.
 2. Tighten the zip tie without damaging the cable insulation.
@@ -333,7 +333,7 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 ***
 
-### Step 3: Test the functionality of the toy by pressing on the switch once. 
+### Step 3: Test the functionality of the toy by pressing on the switch once
 If the toy fails to activate, refer to [troubleshooting for failed toy activation](#what-do–I-do-if-the-toy-does-not-respond-after-adapting-it-and-pressing-the-adapted-switch) or revisit [Part 4: Soldering](#part-4-soldering). Check that there are no issues with the batteries and that the headphone jack cable is soldered securely to the original activation switch of the toy
 
 <img src="assets/images/JPEG%20conversions/completed_2.jpeg" alt="Testing original toy buttons to make sure they work" width="300"/>
