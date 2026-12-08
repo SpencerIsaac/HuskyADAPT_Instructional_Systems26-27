@@ -193,7 +193,7 @@ Use the Phillips screwdriver to remove the 3 base attachment screws (refer to Fi
 
 Carefully remove the bottom plate from the base to expose its internal components.
 
-<img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="600"/>
+<img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="300"/>
 
 *2.2: The internal layout of the toy*
 
@@ -202,8 +202,8 @@ Carefully remove the bottom plate from the base to expose its internal component
 
 Instead of a circuit board, this dice roller has wires directly connected to components. Identify all 4 black and red wire pairs that share the same connection point. Each pair corresponds to a button.
 
-<!-- Insert image pointing out connection points, and example of black and red pair. -->
-*2.3: Location of 4 black and red wire pairs that connect to components*
+[Picture1.pdf](https://github.com/user-attachments/files/36024525/Picture1.pdf)
+*2.3: Annotated image of figure 2.2. Location of 4 black and red wire pairs that connect to components*
 
 To test activation points, briefly bridge the black and red points in its pair with a test wire that has exposed metal at both ends. The corresponding button will activate.
 
