@@ -202,7 +202,8 @@ Carefully remove the bottom plate from the base to expose its internal component
 
 Instead of a circuit board, this dice roller has wires directly connected to components. Identify all 4 black and red wire pairs that share the same connection point. Each pair corresponds to a button.
 
-<img width="306" height="468" alt="Picture1" src="https://github.com/user-attachments/assets/72b11470-47a7-4d87-b95b-7528853dc197" />
+<img width="684" height="1048" alt="Image 12-7-26 at 11 55 PM" src="https://github.com/user-attachments/assets/e08f7521-39c8-4021-bb0f-beea80b41fc2" />
+
 *2.3: Annotated image of figure 2.2. Location of 4 black and red wire pairs that connect to components*
 
 To test activation points, briefly bridge the black and red points in its pair with a test wire that has exposed metal at both ends. The corresponding button will activate.
