@@ -1,8 +1,8 @@
 # How to Build a Paddle Switch
 
-Version 0.1.0 and 21 November 2026
+Version 0.1.0 updated on 7 December 2026
 
-![Fully assembled paddle switch made of coroplast, conductive tape, double sided foam tap, and a universal jack](assets/finishedSwitch.jpeg)
+![Fully assembled paddle switch made of coroplast, conductive tape, double sided foam tap, and a universal jack](assets/finishedSwitch.jpg)
 
 
 ## Introduction
@@ -101,11 +101,11 @@ The general procedure for toy adaptation is as follows:
 ## Full Procedure
 ### Part 1: Prepare the pieces
 #### Step 1: Cutting the pieces
-![Four pieces of cut coroplast needed for assembly of the paddle switch.](assets/part1Step1.jpeg)
-*The four pieces of cut coroplast needed for assembly of the paddle switch*
+![From left to right, pieces A,B,C, and D of cut coroplast needed for assembly of the paddle switch.](assets/part1Step1.jpg)
+*From left to right, pieces A,B,C, and D of cut coroplast needed for assembly of the paddle switch*
 
 Cut four pieces of corrugated plastic (coroplast):
-- **Base (A):** 5.75 x 4 inches.
+- **Base (A):** 6 x 4 inches.
   - > ✏️ **Note**: Flutes (the internal channels in the plastic) should be parallel with the short edge.
 - **Paddle (B):** 5 x 4 inches.
   - > ✏️ **Note**: Flutes should run along with the short edge.
@@ -122,7 +122,7 @@ Cut four pieces of corrugated plastic (coroplast):
 ---
 
 #### Step 2: Score the Piece
-![The paddle piece being scored using a box cutter.](assets/part1Step2.jpeg)
+![The paddle piece being scored using a box cutter.](assets/part1Step2.jpg)
 *The paddle piece being scored using a box cutter*
 
 Score (cut part way through) the Paddle (A) piece, along the short 4 inch side, 1 inch away from the edge.
@@ -168,7 +168,7 @@ Wrap the last inch of the tape around the non-scored edge.
 
 ### Part 3: Assembling the Switch
 #### Step 1: Audio Jack Attachment
-![Tape over wire 1 on Base (A)](assets/Part3Step1.jpeg)
+![Tape over wire 1 on Base (A)](assets/Part3Step1.jpg)
 *Base (A) with wire 1 secured by tape*
 
 
@@ -177,7 +177,7 @@ Place audio jack cable on foam tape:
 - Wire 1 should be attached along long edge
 
 #### Step 2: Secure Shims on Base (A)
-![Layers of foam tape and shims on Base (A)](assets/Part3Step2.jpeg)
+![Layers of foam tape and shims on Base (A)](assets/Part3Step2.jpg)
 *Foam tape secured shims on Base (A)*
 
 Use foam tape to secure shims on Base (A):
@@ -186,14 +186,14 @@ Use foam tape to secure shims on Base (A):
 - Secure shims close to wire 1 but keep wire 2 out
  
  #### Step 3: Attach Paddle (B)
- ![Paddle (B) secured on shims using foam tape](assets/Part3Step3.jpeg)
+ ![Paddle (B) secured on shims using foam tape](assets/Part3Step3.jpg)
 *Paddle (B) secured with foam tape on shims*
 
  Secure Paddle (B) to foam tape on top of shims
 -  Align front edges
 
 #### Step 4: Secure Wire 2
-![Wire 2 secured on top of Paddle (B) with aluminum tape](assets/Part3Step4.jpeg)
+![Wire 2 secured on top of Paddle (B) with aluminum tape](assets/Part3Step4.jpg)
 *Wire 2 secured with aluminum tape*
 
 Tape wire 2 to top with aluminum tape
