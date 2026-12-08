@@ -165,7 +165,7 @@ Set up a well-ventilated workspace with a clear desk or workbench. Work near an 
 
 ---
 
-### Step 3: Assess the functionality of the toy. 
+### Step 3: Assess the functionality of the toy
 
 Press all buttons (indicated by purple circles in Fig. 1.2), one by one, to assess the functionality of the toy. 
 
@@ -193,7 +193,7 @@ Use the Phillips screwdriver to remove the 3 base attachment screws (refer to Fi
 
 Carefully remove the bottom plate from the base to expose its internal components.
 
-<img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="600"/>
+<img src="assets/images/JPEG%20conversions/toy_internal_layout_5.jpeg" alt="Inside of the toy" width="300"/>
 
 *2.2: The internal layout of the toy*
 
@@ -202,17 +202,16 @@ Carefully remove the bottom plate from the base to expose its internal component
 
 Instead of a circuit board, this dice roller has wires directly connected to components. Identify all 4 black and red wire pairs that share the same connection point. Each pair corresponds to a button.
 
-<!-- Insert image pointing out connection points, and example of black and red pair. -->
-*2.3: Location of 4 black and red wire pairs that connect to components*
+<img width="300" alt="Image 12-7-26 at 11 55 PM" src="https://github.com/user-attachments/assets/e08f7521-39c8-4021-bb0f-beea80b41fc2" />
+
+
+*2.3: Annotated image of figure 2.2. Location of 4 black and red wire pairs that connect to components*
 
 To test activation points, briefly bridge the black and red points in its pair with a test wire that has exposed metal at both ends. The corresponding button will activate.
 
-<img src="assets/images/JPEG%20conversions/testing_wires_2.jpeg" alt="Testing the wires to find the activation points" width="300"/>
+<img width="664" alt="Image 12-8-26 at 12 01 AM" src="https://github.com/user-attachments/assets/9514f676-5e8c-4dd7-b306-34a8932c5b39" />
 
 *2.4: Test activation points by using a test wire*
-
-### Step 5: Identify the two pins you wish to connect.
-This would correspond to the next part of the manual where you make space for the new switch.
 
 ---
 
@@ -256,7 +255,7 @@ Position the drill perpendicular to the toy casing and apply gentle, steady pres
 Remove any loose plastic debris and smooth any sharp edges around the hole to prevent damage to the cable.
 
 
-### Step 3: Thread the headphone jack cable through the hole you just created. 
+### Step 3: Thread the headphone jack cable through the hole you just created
 
 Feed the exposed wire ends (leads) through the hole from the outside of the toy. 
 Keep the headphone jack on the outside so that it remains accessible for connecting an external switch.
@@ -267,7 +266,7 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 *3.3: Threading the headphone jack cable through the newly created hole*
 
-### Step 4: Ensure that the headphone jack cable doesn't get ripped out.
+### Step 4: Ensure that the headphone jack cable doesn't get ripped out
 
 1. Wrap a zip tie around the headphone jack cable on the inside of the toy, near the drilled hole.
 2. Tighten the zip tie without damaging the cable insulation.
@@ -334,7 +333,7 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 ***
 
-### Step 3: Test the functionality of the toy by pressing on the switch once. 
+### Step 3: Test the functionality of the toy by pressing on the switch once
 If the toy fails to activate, refer to [troubleshooting for failed toy activation](#what-do–I-do-if-the-toy-does-not-respond-after-adapting-it-and-pressing-the-adapted-switch) or revisit [Part 4: Soldering](#part-4-soldering). Check that there are no issues with the batteries and that the headphone jack cable is soldered securely to the original activation switch of the toy
 
 <img src="assets/images/JPEG%20conversions/completed_2.jpeg" alt="Testing original toy buttons to make sure they work" width="300"/>
@@ -363,7 +362,7 @@ If the toy fails to activate, refer to [troubleshooting for failed toy activatio
 
 ***
 
-### Step 7: Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
+### Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
 
 <img src="assets/images/JPEG%20conversions/button_press_&_dice_6.jpeg" alt="Working switch adapted dice roller" width="300"/>
 
