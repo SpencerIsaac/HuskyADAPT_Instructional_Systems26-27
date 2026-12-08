@@ -204,16 +204,14 @@ Instead of a circuit board, this dice roller has wires directly connected to com
 
 <img width="300" alt="Image 12-7-26 at 11 55 PM" src="https://github.com/user-attachments/assets/e08f7521-39c8-4021-bb0f-beea80b41fc2" />
 
+
 *2.3: Annotated image of figure 2.2. Location of 4 black and red wire pairs that connect to components*
 
 To test activation points, briefly bridge the black and red points in its pair with a test wire that has exposed metal at both ends. The corresponding button will activate.
 
-<img width="1328" height="976" alt="Image 12-8-26 at 12 01 AM" src="https://github.com/user-attachments/assets/9514f676-5e8c-4dd7-b306-34a8932c5b39" />
+<img width="664" alt="Image 12-8-26 at 12 01 AM" src="https://github.com/user-attachments/assets/9514f676-5e8c-4dd7-b306-34a8932c5b39" />
 
 *2.4: Test activation points by using a test wire*
-
-### Step 5: Identify the two pins you wish to connect.
-This would correspond to the next part of the manual where you make space for the new switch.
 
 ---
 
