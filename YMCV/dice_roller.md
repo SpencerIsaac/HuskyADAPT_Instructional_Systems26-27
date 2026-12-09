@@ -165,7 +165,7 @@ Set up a well-ventilated workspace with a clear desk or workbench. Work near an 
 
 ---
 
-### Step 3: Assess the functionality of the toy
+### Step 3: Assess the functionality of the toy. 
 
 Press all buttons (indicated by purple circles in Fig. 1.2), one by one, to assess the functionality of the toy. 
 
@@ -204,7 +204,6 @@ Instead of a circuit board, this dice roller has wires directly connected to com
 
 <img width="300" alt="Image 12-7-26 at 11 55 PM" src="https://github.com/user-attachments/assets/e08f7521-39c8-4021-bb0f-beea80b41fc2" />
 
-
 *2.3: Annotated image of figure 2.2. Location of 4 black and red wire pairs that connect to components*
 
 To test activation points, briefly bridge the black and red points in its pair with a test wire that has exposed metal at both ends. The corresponding button will activate.
@@ -212,6 +211,9 @@ To test activation points, briefly bridge the black and red points in its pair w
 <img width="664" alt="Image 12-8-26 at 12 01 AM" src="https://github.com/user-attachments/assets/9514f676-5e8c-4dd7-b306-34a8932c5b39" />
 
 *2.4: Test activation points by using a test wire*
+
+### Step 5: Identify the two pins you wish to connect.
+This would correspond to the next part of the manual where you make space for the new switch.
 
 ---
 
@@ -241,7 +243,9 @@ Refer to Fig. 3.1 for possible drilling locations and mark your selected spot.
 
 > 💡 **Tip**: Check both the inside and outside of the toy shell before drilling so you don't hit internal wires or components, and ensure the external switch jack has plenty of clearance.
 
-### Step 2: Use the electric drill to open up a hole at your determined spot
+### Step 2: Use the electric drill to create your exit hole
+
+> ⚠️ **Caution**: Remove all batteries before drilling. Make sure that the toy is secured in place while drilling, so that it doesn't go flying off
 
 Select a drill bit large enough for the headphone jack cable to pass through. 
 Position the drill perpendicular to the toy casing and apply gentle, steady pressure until the drill bit passes through the plastic.
@@ -250,12 +254,10 @@ Position the drill perpendicular to the toy casing and apply gentle, steady pres
 
 *3.2: Drill a hole through your determined spot*
 
-> ⚠️ **Caution**: Remove all batteries before drilling. Make sure that someone else is securing the toy in place while drilling, so that it doesn't go flying off
-
-Remove any loose plastic debris and smooth any sharp edges around the hole to prevent damage to the cable.
+Remove any loose plastic debris and smooth any sharp edges around the hole using sand paper to prevent damage to the cable.
 
 
-### Step 3: Thread the headphone jack cable through the hole you just created
+### Step 3: Thread the headphone jack cable through the hole you just created. 
 
 Feed the exposed wire ends (leads) through the hole from the outside of the toy. 
 Keep the headphone jack on the outside so that it remains accessible for connecting an external switch.
@@ -266,7 +268,8 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 *3.3: Threading the headphone jack cable through the newly created hole*
 
-### Step 4: Ensure that the headphone jack cable doesn't get ripped out
+### Step 4: Ensure that the headphone jack cable doesn't get ripped out.
+To prevent the audio jack cable from disconnecting when tugged, we recommend adding a zip tie and hot glue inside the toy as a stopper.
 
 1. Wrap a zip tie around the headphone jack cable on the inside of the toy, near the drilled hole.
 2. Tighten the zip tie without damaging the cable insulation.
@@ -281,37 +284,41 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 ## Part 4: Soldering
 
-> ⚠️ **Caution**: Wear safety goggles and exercise caution while operating the soldering iron
+> ⚠️ **Caution**: Wear safety goggles and exercise caution while operating the soldering iron.
 
-> 💡 **Tip**: If it's been a while since you last soldered and need a refresher, reference a [soldering tutorial video](https://youtu.be/Qps9woUGkvI?is=0hSNWlaVvcKcSvWT)
+> 💡 **Tip**: If it has been a while since you last soldered and need a refresher, reference a [soldering tutorial video](https://youtu.be/Qps9woUGkvI?is=0hSNWlaVvcKcSvWT).
 
-### 4.1: Prepare and apply flux to the wires
+### Step 1: Prepare and tin the wires
 
-#### Step 1: Strip a small amount of insulation (about 1/8" to 1/4") from the ends of the headphone jack wires so the bare wire strands are exposed.
-#### Step 2: Twist the exposed strands tightly between your fingers so they do not fray.
-#### Step 3: Apply a small amount of flux to the wire ends or connection points to help the solder flow cleanly.
+1. Strip a small amount of insulation (about 1/8" to 1/4") from the ends of the headphone jack wires so the bare wire strands are exposed.
+2. Twist the exposed strands tightly between your fingers so they do not fray.
+3. Touch the hot soldering iron tip to the twisted wire strands and feed a small amount of solder onto the wire (tinning) so the strands bond together cleanly before attaching them.
 
-<img src="assets/images/JPEG%20conversions/soldering_5.jpeg" alt="Applying flux from a green flux pen to wires inside the dice roller base" width="300"/>
+<img src="assets/images/JPEG%20conversions/soldering_5.jpeg" alt="Preparing wires inside the dice roller base" width="300"/>
 
-*4.1: Applying flux to the connection area while holding the wires in place*
+*4.1: Preparing and positioning the wires at the connection area*
 
-<img src="assets/images/JPEG%20conversions/soldering_iron_&_metal_1.jpeg" alt="Close up using flux" width="300"/>
+<img src="assets/images/JPEG%20conversions/soldering_iron_&_metal_1.jpeg" alt="Close up tinning the wire ends with solder" width="300"/>
 
-> 💡 **Tip**: Using flux makes it much easier for solder to wet the metal cleanly and reduces the chance of cold joints or solder bridges.
+*4.2: Close up of the soldering iron and solder*
 
-### 4.2: Solder the wires to the activation points
+> 💡 **Tip**: Pre-tinning the twisted strands with solder keeps thin wires from fraying and makes attaching them to the activation points much faster and cleaner.
 
-#### Step 1: Locate the two activation points (such as a red and black wire pair or switch terminals) you identified in [Part 2](#part-2-understanding-the-circuitry) for the button you want to adapt.
-#### Step 2: Hold the soldering iron tip against the joint while feeding a small amount of solder so it flows smoothly around the connection.
-#### Step 3: Remove the solder first, then the iron, and hold the wire steady for a couple of seconds until the joint solidifies. Repeat for the second wire.
+### Step 2: Solder the wires to the activation points
+
+1. Locate the two activation points (such as a red and black wire pair or switch terminals) you identified in [Part 2](#part-2-understanding-the-circuitry) for the button you want to adapt.
+2. Hold the soldering iron tip against the joint while feeding a small amount of solder so it flows smoothly around the connection.
+3. Remove the solder first, then the iron, and hold the wire steady for a couple of seconds until the joint solidifies. Repeat for the second wire.
 
 <img src="assets/images/JPEG%20conversions/soldering_9.jpeg" alt="Soldering iron and solder wire joining a wire to a terminal inside the dice roller base" width="300"/>
 
-*4.2: Soldering the wire onto the activation point inside the dice roller base*
+*4.3: Soldering the wire onto the activation point inside the dice roller base*
 
-> ⚠️ **Caution**: Avoid applying too much solder or holding the iron on one spot for too long, which can cause solder bridges or damage nearby components.
+> ⚠️ **Caution**: Avoid applying too much solder or holding the iron in one spot too long (especially once it starts smoking), as this can cause solder bridges or damage nearby components.
 
-> ✏️ **Note**: Make sure there is a little slack on the wires inside the toy so they are not pulled taut when you close the casing in [Part 5](#part-5-testing-and-reassembling-the-adapted-toy).
+> ⚠️ **Caution**: Keep the hot soldering iron away from plastic wire insulation and the toy casing; melting the plastic can burn through the wires and release harmful fumes.
+
+> ✏️ **Note**: Leave a little slack on the new headphone jack wires so they are not pulled taut when you close the casing in [Part 5](#part-5-testing-and-reassembling-the-adapted-toy). It is also common (especially on your first adaptation) for the toy's original wires to accidentally detach while soldering; if they do, simply solder them back onto the same activation points alongside your new wires with enough slack to sit comfortably inside the shell.
 
 ---
 
@@ -333,8 +340,8 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 ***
 
-### Step 3: Test the functionality of the toy by pressing on the switch once
-If the toy fails to activate, refer to [troubleshooting for failed toy activation](#what-do–I-do-if-the-toy-does-not-respond-after-adapting-it-and-pressing-the-adapted-switch) or revisit [Part 4: Soldering](#part-4-soldering). Check that there are no issues with the batteries and that the headphone jack cable is soldered securely to the original activation switch of the toy
+### Step 3: Test the functionality of the toy by pressing on the switch once. 
+If the toy fails to activate, refer to [troubleshooting for failed toy activation](#what-do–I-do-if-the-toy-does-not-respond-after-adapting-it-and-pressing-the-adapted-switch) or revisit [Part 4: Soldering](#part-4-soldering). Check that there are no issues with the batteries and that the headphone jack cable is soldered securely to the original activation switch of the toy.
 
 <img src="assets/images/JPEG%20conversions/completed_2.jpeg" alt="Testing original toy buttons to make sure they work" width="300"/>
 
@@ -362,7 +369,7 @@ If the toy fails to activate, refer to [troubleshooting for failed toy activatio
 
 ***
 
-### Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
+### Step 7: Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
 
 <img src="assets/images/JPEG%20conversions/button_press_&_dice_6.jpeg" alt="Working switch adapted dice roller" width="300"/>
 
@@ -523,4 +530,4 @@ HuskyAdapt is a student organization at the University of Washington, Seattle ca
 
 Instructional Systems, a branch within HuskyAdapt, aims to employ human-centered design practices to connect communities with the resources, knowledge, and networks to create accessible play. This goal is achieved specifically through the study of existing programs and the needs of aspiring community facilitators, the creation of clear, user-centered manuals, and the design of programs and content strategy to support communities.
 
-For more information about Husky Adapt or Instructional Systems, visit the [Husky Adapt homepage] (https://www.huskyadapt.me.uw.edu) or contact us at adaptuw@uw.edu. 
+For more information about Husky Adapt or Instructional Systems, visit the [Husky Adapt homepage] (https://www.huskyadapt.me.uw.edu) or contact us at adaptuw@uw.edu
