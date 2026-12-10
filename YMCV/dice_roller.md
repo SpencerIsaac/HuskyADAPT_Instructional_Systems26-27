@@ -268,7 +268,10 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 *3.3: Threading the headphone jack cable through the newly created hole*
 
-### Step 4: Ensure that the headphone jack cable doesn't get ripped out.
+### Step 4: Secure the headphone jack cable.
+
+> ✏️ **Note**: This step is optional and is meant to prevent the soldered leads from becoming disconnected when the headphone jack cable is tugged on.
+
 To prevent the audio jack cable from disconnecting when tugged, we recommend adding a zip tie and hot glue inside the toy as a stopper.
 
 1. Wrap a zip tie around the headphone jack cable on the inside of the toy, near the drilled hole.
