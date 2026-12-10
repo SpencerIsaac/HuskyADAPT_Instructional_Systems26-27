@@ -6,7 +6,7 @@
 Version no. 1 and last updated on 11/22/2026
 
 <!-- Many teams included alt text eyyy -->
-<img src="kalm-pics/toy-and-box.jpg" alt="Picture of toy" />
+<img src="kalm-pics/toy-and-box.jpg" alt="Picture of toy car next to its box" />
 
 <!-- YMCV key intro info -->
 # Introduction
@@ -19,13 +19,19 @@ Version no. 1 and last updated on 11/22/2026
 
 <!-- KALM good standard info -->
 ## Toy details
-**Link**: https://a.co/d/0idWK1Hf 
 
-**Name**: Light Up Fire Truck Toy for Kids 3+, Baby Sensory Car with Music, Boy Gifts 
 
-**Brand**: TNOIE
+| **Detail** | **Information** |
+|---|---|
+| Name | Light Up Fire Truck Toy for Kids 3+, Baby Sensory Car with Music, Boy Gifts  |
+| Brand | TNOIE |
+| Manufacturer | TNOIE |
+| Model number | FW-338 |
+| UPC | X0048H49XP |
+| Power source | 3 AA batteries |
+| Purchase link | [Purchase on Amazon](https://a.co/d/0idWK1Hf ) |
 
-**UPC**: X0048H49XP
+
 
 ## Toy features
 | Light | Sound | Motion |
@@ -129,7 +135,7 @@ Link out.
 <!-- Subsection as heading allows for clearer distinction of which images belong to which step -->
 ### Step 1: Remove the toy from the package
 
-<img src="" alt="Process photo" />
+<img src="kalm-pics/toy-and-box.jpg" alt="Process photo" />
 
 *Image of toy next to packaging*  
 
@@ -137,10 +143,6 @@ Link out.
 <!-- YMCV provided emojis! -->
 
 > ✏️ **Note**: If the toy will be donated or gifted, try not to damage the packaging while opening. Set packaging aside.
-
-> ⚠️ **Caution**: Caution. 
-
-> 💡 **Tip**: Tip.  
 
 <!-- Separators from KALM; good visual separation between steps -->
 ---
@@ -151,39 +153,26 @@ Link out.
 Insert batteries and turn the toy on.
 Check to make sure all features work: Does the car light up? Drive? Play music?
 
-<img src="kalm-pics/toy-with-lights-on.jpg" alt="Process photo" />
+<img src="kalm-pics/toy-with-lights-on.jpg" alt="Toy car with lights on" />
 
 *Image of toy with lights on*
-
----
-
-### Step 3: Preparing for disassembly / Lay out tools
-
-*Image of toy and tools laid out* 
-Remove batteries and prepare disassembly tools.
-
 ---
 
 ## Part 2: Understanding the circuit board
 ### Step 1: Unscrew the covers
+Remove batteries and prepare disassembly tools.
 
 Unscrew the 8 screws pictured.
-Unscrew an addtional 4 screws.
+Unscrew an addtional 4 screws after taking off the top layer.
 > 💡 **Tip**: Put the screws somewhere safe so they don't get lost.
 
-<img src="kalm-pics/toy-unscrewed.jpg" alt="Process photo" />
+<img src="kalm-pics/toy-unscrewed.jpg" alt="Toy car unscrewed and pulled apart" />
 
 *Image of unscrewing tools*  
 
 ### Step 2: Find and get access to the circuit board
 
-<img src="kalm-pics/circuitboard.jpg" alt="Process photo" />
-
-*Caption here*  
-
- ### Step 3: Test wire combinations to make sure features work
-
-<img src="kalm-pics/testing-pins.jpg" alt="Process photo" />
+<img src="kalm-pics/circuitboard.jpg" alt="Circuitboard of toy car" />
 
 *Caption here*  
 
@@ -191,15 +180,25 @@ Unscrew an addtional 4 screws.
 
 ## Part 3: Making Space for the New Switch
 
-### Step 1: Drill a hole for the headphone jack
-<img src="kalm-pics/hole-in-toy.jpg" alt="Process photo" />
-<img src="kalm-pics/drilling-hole.jpg" alt="Process photo" />
+Typically during toy adaption, drilling is done after the toy is soldered. However, due to the construction of this toy, drilling must be done before.
 
+### Step 1: Drill a hole for the headphone jack
+> 💡 **Tip**: We recommend drilling the hole near the trunk, but this can be adjusted for personal preference.
+<img src="kalm-pics/drilling-diagram.png" alt="A diagram for drilling a hole" />
+
+<img src="kalm-pics/drilling-hole.jpg" alt="Drilling a hole into toy car" />
+
+### Step 2: File the hole
+
+Use the file to remove any plastic debris from the side of the hole, and to soften any sharp edges.
+
+### Step 3: Feed the headphone jack through the hole with the stripped wire side on the inside of the toy.
+
+This toy *must* be soldered with the headphone jack already through the drilled hole, otherwise it will be impossible to reassemble.
 
 ---
 
 ## Part 3: Soldering
-> ⚠️ **Caution**: Remove the batteries before soldering!!!
 
 There are 2 soldering options for adapting this toy:
 
@@ -208,29 +207,30 @@ There are 2 soldering options for adapting this toy:
 
 Functions other than the one selected for soldering will only be available through the built-in switch on the toy, and will be inaccessible from the adapted switch.
 
- ### Step 1: Use soldering iron to melt a droplet of metal onto the right circuit and press the wire in for around 5 seconds
-Gently tug the wire to see if it is securely attached
+### Step 1: Test pin combinations
+With the batteries stil in the toy, use the test wire to make the desired circuitboard connections as listed above. Hold the ends of the wires to the pins for a few seconds, and make sure the correct toy features turn on.\
+
+### Step 2: Remove the batteries from the toy
+
+### Step 3: Use soldering iron to melt a droplet of metal onto the right circuit and press the wire in for around 5 seconds
+> ⚠️ **Caution**: Remove the batteries before soldering!!!
+
+If you are new to soldering, or want help with the procedure, reference our soldering manual:
+[Link to Soldering Manual](KALM\soldering-manual.md)
+
+Gently tug the wire to make sure it is securely attached
 <img src="" alt="Process photo" />
-
 *Caption here*  
 
-*Caption here*  
----
-## Part 4: Making space for the new switch
-### Step 1: Drill a hole for the headphone jack
-> 💡 **Tip**: We recommend drilling the hole near the trunk, but this can be adjusted for personal preference.
----
-<img src="kalm-pics/drilling-hole.jpg" alt="Process photo" />
-
-## Part 5: Testing and reassembling the adapted toy
+## Part 4: Testing and reassembling the adapted toy
 
 ### Reassembling
-<img src="kalm-pics/correct-gear-setup.jpg" alt="Process photo" />
+<img src="kalm-pics/correct-gear-setup.jpg" alt="The correct gear setup for toy car" />
 
 ### Testing
 To see if you correctly adapted the toy, screw the cover back on and test with the new button to see if the car lights up (Option A) or moves and makes sound (Option B), depending on the soldering option chosen in Part 3.
 
-<img src="kalm-pics/adapted-with-lights-on.jpg" alt="Process photo" />
+<img src="kalm-pics/adapted-with-lights-on.jpg" alt="Adapted toy with lights on" />
 
 If it is not working, go back to Part 2 Step 2 and troubleshoot from there. 
 
@@ -238,22 +238,51 @@ If it is not working, go back to Part 2 Step 2 and troubleshoot from there.
 
 # Appendix
 
-## Troubleshooting
-Link out.
+### Troubleshooting
+
+Use the following table to document common issues encountered during testing.
+
+| **Issue** | **Component to inspect** |
+|---|---|
+| Toy does not turn on. | Battery compartment and original activation circuit. |
+| External switch does not activate the toy. | Audio jack cable and external switch connection. |
+| Original button does not function. | Original button connections. |
+| Toy car does not operate. | Gears and internal connections. |
+| Audio jack is loose. | Audio jack placement and enclosure. |
+| Incorrect or unknown gear placement | Gear and internal connections. Look at the photo [linked here](#part-5-testing-and-reassembling-the-adapted-toy) as reference |
+
+> Contact us at adaptuw@uw.edu for help troubleshooting any issues
+
 
 ## FAQ
-Link out.
+[Link to FAQ](TBD/FAQ.md)
 
-## Resources
-- Tools and Setup Link out
-- Soldering Link out
+## Guides
+- [Tools and Setup](AWESOME/toolsandmaterials.md)
+- [Soldering](KALM/soldering-manual.md ) 
 
-## Acknowledgements
-Resources used to develop this manual. People who helped: contributors, editors, etc.
+### Resources
+- [Full Resource Links](TBD/ResourceLinks.md)
+- [HuskyADAPT](https://depts.washington.edu/adaptuw/)
+- [TNOIE Store Page](https://www.amazon.com/stores/page/4138CA92-6E21-4B33-B62C-D3F192ED78DC?ingress=2&lp_context_asin=B0D3V2GYXK&visitId=5071c993-7bc9-4fd8-86b3-3e9081a973a1&store_ref=bl_ast_dp_brandlogo_sto&ref_=ast_bln)
+- [Enabling Devices](https://enablingdevices.com/)
 
-<!-- Should also live in the style guide. Will be under development! -->
+### Acknowledgements
+
+This manual was developed as part of HuskyADAPT's toy adaptation efforts.
+
+**Contributors:**
+- Manual authors: [Kenzie Chen, Aadya Garg, Lina Lo, Mari Kramer]
+- Editors and reviewers: [Kenzie Chen, Aadya Garg, Lina Lo, Mari Kramer, HuskyADAPT Instructional Systems Branch Members]
+- Photography: [Kenzie Chen, Aadya Garg]
+- Visuals: [Kenzie Chen, Lina Lo, Aadya Garg]
+
+
 ## About HuskyADAPT and Instructional Systems
 HuskyADAPT is a student organization at the University of Washington, Seattle campus, dedicated to supporting accessible design and inclusive play technology. We train the next generation of inclusively-minded engineers, clinicians, and educators to help make the world a more equitable place. We do this through our four branches: Toy Adaptation, Design Teams, Go Baby Go, and Instructional Systems! 
 
 This manual was created by the Instructional Systems team, which is HuskyADAPT's newest branch. We focus on creating accesible toy adaptation manuals to foster participation in toy adaptation everywhere. We try to meet as many different learning needs as possible, using various techniques to make our manuals inclusive for all. 
+
+
+
 
