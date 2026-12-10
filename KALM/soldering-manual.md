@@ -58,7 +58,7 @@ Before starting the soldering procedures, you should already have the following 
 Touch each end of the test wires to different pins on the board. Try different pin combinations until the desired toy output/s turn on (ie. motor=movement, speaker=sound, lights=light)
 
 For our example toy, we wanted the adapted switch to turn the car's lights on. Here is our final pin combination, connected with the test wire, toggling the lights on.
-<img src="kalm/testing-pins.jpg" alt="Correct Light-up Car pins" />
+<img src="kalm-pics/testing-pins.jpg" alt="Correct Light-up Car pins" />
 
 ### 2. Remove batteries from toy
 > ⚠️ **Caution**: THIS IS EXTREMELY IMPORTANT: DO NOT BEGIN SOLDERING YOUR TOY UNTIL BATTERIES HAVE BEEN REMOVED.
@@ -97,7 +97,7 @@ Put the adaptor through the whole you drilled before soldering the toy.
 
 Pull some metal wire from the coil, and touch the tip of the iron to the wire. Hold for a few seconds until the wire begins to melt. The melted solder should collect into a bead at the tip of the iron.
 
-<img src="KALM/kalm-sold/soldering_melting.png" alt="Melting a drop of metal wire on soldering pen" />
+<img src="kalm-sold/soldering_melting.png" alt="Melting a drop of metal wire on soldering pen" />
 
 ## Step 5 - Attach to wire and circuit board
 
@@ -105,7 +105,7 @@ Hold the bead of solder to the pin and wire on the circuit board. The bead shoul
 
 If the solder does not connect correctly, use the iron to reheat the solder and adjust as needed. You can also melt more solder off of the solder spool.
 
-<img src="KALM/kalm-sold/soldering.png" alt="Soldering wire to circuit board" />
+<img src="kalm-sold/soldering.png" alt="Soldering wire to circuit board" />
 
 > ⚠️ **Caution**: Make sure soldered pins do not touch each other
 
@@ -113,7 +113,7 @@ If the solder does not connect correctly, use the iron to reheat the solder and 
 
 Wait 5 seconds after removing the iron. Tug the wire gently to make sure it is properly attached to the circuit board. If the wire feels loose or detaches easily, repeat Step 5 until it is secure.
 
-<img src="KALM/kalm-sold/tug-test.jpg" alt="Tugging on wire to check attachment" />
+<img src="kalm-sold/tug-test.jpg" alt="Tugging on wire to check attachment" />
 
 # Appendix
 
