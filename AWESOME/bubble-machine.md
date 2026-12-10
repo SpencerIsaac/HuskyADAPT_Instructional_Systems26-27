@@ -1,14 +1,14 @@
 # How to Switch Adapt the Funrise Gazillion Bubbles Hurricane
 
-Version 2.0.0 | Last updated: 22 November 2026
+Version 2.1.0 | Last updated: 7 December 2026
 
-![Funrise Gazillion Bubbles Hurricane](bubbleimages/bubbleboxfront.JPG)
+![Funrise Gazillion Bubbles Hurricane](bubbleimages/bubblescompleted.JPG)
 
 ## Introduction
 
-The Funrise Gazillion Bubbles Hurricane is a battery-operated toy that uses a motorized mechanism to produce bubbles.
+The Funrise Gazillion Bubbles Hurricane is a battery-operated toy that blows bubbles. A motor spins a wheel of bubble wands, and a fan blows air through the wands to make bubbles.
 
-This adaptation guide explains how to modify the bubble machine to support an external adaptive switch. The modification provides an alternative way to activate the toy while retaining its original functionality.
+This adaptation guide explains how to modify the bubble machine to support an external adaptive switch. Users can then use this switch or the original switch to activate the bubble blower.
 
 > For more information, reach out to HuskyADAPT at adaptuw@uw.edu.
 
@@ -26,17 +26,18 @@ This adaptation guide explains how to modify the bubble machine to support an ex
 
 ### Toy features
 
-The following table identifies the sensory outputs involved in operating the toy. Confirm each feature by testing the physical toy.
+The following table identifies the sensory outputs involved in operating the toy.
 
 | Light | Sound | Motion |
 |:---:|:---:|:---:|
-| [ ] | [x] | [ ] |
+| [ ] | [x] | [x] |
 
 ### Adaptation difficulty
 
+<!-- TODO: The rating is provisional until the toy adaptation leads define the 1/3, 2/3, and 3/3 levels. -->
 **Difficulty 2/3: Intermediate**
 
-This project involves modifying the toy's existing electrical circuit and adding an external switch connection. Previous experience with basic electronics and soldering is recommended. An experienced adult should supervise modifications involving electrical tools and components.
+Compared with other toy adaptations, this one has an average level of difficulty. It requires a triangle driver to open the toy, drilling one hole, and soldering two connections.
 
 ### Table of contents
 
@@ -44,16 +45,15 @@ This project involves modifying the toy's existing electrical circuit and adding
   - [Toy details](#toy-details)
   - [Toy features](#toy-features)
   - [Adaptation difficulty](#adaptation-difficulty)
-  - [Table of Contents](#table-of-contents)
+  - [Table of contents](#table-of-contents)
 - [General procedure](#general-procedure)
 - [Safety precautions](#safety-precautions)
 - [Tools and setup](#tools-and-setup)
 - [Full procedure](#full-procedure)
-  - [Part 1: Preparing the toy](#part-1-preparing-the-toy)
+ - [Part 1: Preparing the toy](#part-1-preparing-the-toy)
     - [Step 1: Remove the toy from the package](#step-1-remove-the-toy-from-the-package)
-    - [Step 2: Assess the toy's functions](#step-2-assess-the-toys-functions)
-    - [Step 3: Document the original button](#step-3-document-the-original-button)
-  - [Part 2: Understanding the circuit board](#part-2-understanding-the-circuit-board)
+    - [Step 2: Test the toy's original functions](#step-2-test-the-toys-original-functions)
+  - [Part 2: Understanding the wiring](#part-2-understanding-the-wiring)
   - [Part 3: Making space for the new switch](#part-3-making-space-for-the-new-switch)
   - [Part 4: Soldering](#part-4-soldering)
     - [4.1: Identifying the switch connection](#41-identifying-the-switch-connection)
@@ -71,9 +71,9 @@ This project involves modifying the toy's existing electrical circuit and adding
 The general procedure for toy adaptation is as follows:
 
 1. Unpackage the toy.
-2. Assess the toy's functions. Determine what components you want to make switch-accessible.
+2. Assess the toy's functions. The bubble blower is the function that will become switch-accessible.
 3. Take the toy apart.
-4. Identify the main circuit points responsible for the function(s) selected.
+4. Identify the main circuit points that turn on the bubble blower.
 5. Drill a hole into the toy case and feed the switch wires through.
 6. Solder an audio jack in parallel to the main circuit.
 7. Test the toy.
@@ -100,7 +100,10 @@ When drilling:
 
 - Drill away from yourself and watch your fingers.
 
-## Tools and Setup
+## Tools and setup
+
+<!-- TODO: Replace grainy graphics with the high-quality versions from Jordan's Google Slides link (page 3 comment in bubble-machine.pdf). -->
+<!-- TODO: Add a photo of the triangle driver (item 16). -->
 
 | **Instructions** | **Illustrations** |
 |:---|:---|
@@ -120,96 +123,77 @@ When drilling:
 
 ![Funrise Gazillion Bubbles Hurricane removed from its original packaging](bubbleimages/bubblesunpacked.JPG)
 
-*Figure 1. The Funrise Gazillion Bubbles Hurricane before adaptation.*
+*Figure 1. The bubble machine out of its packaging, before adaptation.*
 
-- Remove the toy from its packaging.
-- Identify the included components and accessories.
-- Locate the battery compartment.
-- Identify the original switch.
-- Locate the bubble reservoir and motorized mechanism.
+1. Remove the toy from its packaging.
+2. Get familiar with the toy. Find the following parts, which are referenced later:
+   - Included components and accessories
+   - Battery compartment
+   - Original switch
+   - Bubble liquid compartment and bubble blower
 
-> **Note:** Take photographs of the toy before beginning the adaptation. Use these photographs as references during reassembly.
+> **Note:** Be careful not to damage the original packaging if you intend to donate the toy.
+
+> **Tip:** Take photographs of the toy before beginning the adaptation. Use these photographs as references during reassembly.
 
 ---
 
-#### Step 2: Assess the toy's functions
+#### Step 2: Test the toy's original functions
 
-![Funrise Gazillion Bubbles Hurricane showing its battery compartment](bubbleimages/bubblesbatterycompartment.JPG)
+![](bubbleimages/bubblesbatterycompartment.JPG)
 
 *Figure 2. Battery compartment of the bubble machine.*
 
-- Remove the front bubble liquid compartment.
-- Remove the rubber band from the bubble blower.
-- Reattach the front bubble liquid compartment.
-- Remove the top.
-- Unscrew the 4 screws with a Phillips head screwdriver to access the battery compartment.
-- Insert 6 AA batteries in the correct orientations.
-- Test the original switch.
-- Identify the toy's original functions.
-- Observe how the bubble-blowing mechanism operates.
+![](bubbleimages/bubblesback.JPG)
+
+*Figure 3. Original switch of the bubble machine.*
+
+1. Prepare the bubble blower:
+   - Remove the front bubble liquid compartment.
+   - Remove the rubber band from the bubble blower.
+   - Reattach the front bubble liquid compartment.
+2. Insert the batteries:
+   - Remove the top.
+   - Unscrew the 4 screws with a Phillips head screwdriver to access the battery compartment.
+   - Insert 6 AA batteries in the correct orientations.
+3. Test the original switch:
+   - Turn on the original switch. The motor and fan should start, and the bubble wheel should spin.
+   - Turn off the original switch. The toy should stop.
 
 > **Tip:** Record the toy's original functionality before making modifications. This provides a reference for testing the adapted toy.
 
 ---
 
-#### Step 3: Document the original switch
-
-![Funrise Gazillion Bubbles Hurricane showing its original switch](bubbleimages/bubblesback.JPG)
-
-*Figure 3. Original switch of the bubble machine.*
-
-- Document the appearance and location of the original switch.
-- Test how the original switch activates the toy.
-- Document the toy's original operation.
-
-> **Note:** Document whether the original button activates continuous operation or requires repeated interaction.
-
----
-
-### Part 2: Understanding the circuit board
+### Part 2: Understanding the wiring
 
 ![Internal wiring of the Funrise Gazillion Bubbles Hurricane](bubbleimages/bubbleswiring.JPG)
 
-*Figure 4. Internal wiring and original activation circuit.*
+*Figure 4. Internal wiring and original switch.*
 
-- Unscrew the battery compartment using the triangle driver.
-- Identify the electrical components responsible for operating the toy.
-- Use a test wire to determine how to activate the toy.
+1. Unscrew the battery compartment using the triangle driver.
+2. Find the original switch. The two terminals with orange wires are where you will connect the audio jack.
+3. With the batteries in and the original switch off, touch both terminals with a test wire. The bubble blower should turn on.
 
-Document the following:
-
-- Original switch connections.
-- Main circuit points responsible for activation.
-- Proposed audio jack connection points.
-
-> **Note:** Confirm the circuit layout using the physical toy before documenting the electrical connections.
+> **Note:** Check that the wiring inside your toy matches Figure 4.
 
 ---
 
 ### Part 3: Making space for the new switch
 
-![Proposed audio jack location on the toy enclosure](bubbleimages/bubblesdrillinghole.JPG)
+![Proposed audio jack location on the toy enclosure](bubbleimages/bubblesdrillinghole2.0.png)
 
 *Figure 5. Proposed location for the audio jack connection.*
 
-- Identify an appropriate location for the audio jack on the toy case.
+> **Note:** Remove all batteries from the toy before drilling.
 
-Document the following:
-
-- Proposed audio jack location.
-- Available space within the toy case.
-- Clearance from internal components.
-- Placement of the audio jack cable.
-- Accessibility of the external switch connection.
-
-- Make a hole in the toy using the drill.
-- Clean the hole with file.
+1. Remove the batteries.
+2. Identify an appropriate location for the audio jack on the toy case.
+3. Make a hole in the toy using the drill.
+4. Clean the hole with the file.
 
 ---
 
 ### Part 4: Soldering
-
-Document the electrical modification that connects the external switch to the toy's activation circuit.
 
 #### 4.1: Identifying the switch connection
 
@@ -217,8 +201,9 @@ Document the electrical modification that connects the external switch to the to
 
 *Figure 6. Circuit board showing the connection points.*
 
-- Verify the connection points from the image above by using the test wire.
-- Remove the batteries.
+1. Reinsert the batteries.
+2. Verify the connection points from the image above by using the test wire.
+3. Remove the batteries.
 
 
 #### 4.2: Connecting the audio jack cable
@@ -227,8 +212,8 @@ Document the electrical modification that connects the external switch to the to
 
 *Figure 7. Completed audio jack cable connection.*
 
-- Thread the audio jack cable wire through the hole made in [Part 3](#part-3-making-space-for-the-new-switch).
-- Solder the wires to the two connection points marked in [Step 4.1](#41-identifying-the-switch-connection)
+1. Thread the audio jack cable wire through the hole made in [Part 3](#part-3-making-space-for-the-new-switch).
+2. Solder the wires to the two connection points marked in [Step 4.1](#41-identifying-the-switch-connection).
 
 > **Note:** Never solder when the batteries are still in the toy.
 
@@ -240,20 +225,18 @@ Document the electrical modification that connects the external switch to the to
 
 *Figure 8. Completed Funrise Gazillion Bubbles Hurricane adaptation.*
 
-- Test the adapted toy to confirm that the external switch operates as intended.
-- Reattach the battery compartment using the triangle driver.
-- Reattach the battery compartment lid using the Phillips screwdriver.
-- Reattach the top.
+1. Reinsert the batteries.
+2. Test the adapted toy to confirm that the external switch operates as intended.
+3. Reattach the battery compartment using the triangle driver.
+4. Reattach the battery compartment lid using the Phillips screwdriver.
+5. Reattach the top.
 
 Complete the following checks:
 
-- [ ] The original button functions as intended.
-- [ ] The external switch activates the toy.
-- [ ] The bubble-blowing mechanism operates correctly.
-- [ ] The audio jack connection remains secure.
-- [ ] The electrical components are properly enclosed.
-- [ ] The toy case is securely reassembled.
-- [ ] The toy operates without obstruction.
+- [ ] The original switch still functions. If it does not, see [Troubleshooting](#troubleshooting).
+- [ ] The external switch activates the toy and operates the bubble-blowing mechanism correctly.
+- [ ] The audio jack cable is secure. Give it a gentle tug; it should not move or disconnect.
+- [ ] The toy is securely reassembled with all electrical components enclosed.
 
 > **Note:** Verify the electrical connections against the actual circuit before testing the adapted toy.
 
@@ -269,7 +252,7 @@ Use the following table to document common issues encountered during testing.
 |---|---|
 | Toy does not turn on. | Battery compartment and original activation circuit. |
 | External switch does not activate the toy. | Audio jack cable and external switch connection. |
-| Original button does not function. | Original button connections. |
+| Original switch no longer works. | Original button connections. |
 | Bubble mechanism does not operate. | Motorized mechanism and internal connections. |
 | Audio jack is loose. | Audio jack placement and enclosure. |
 
@@ -293,7 +276,7 @@ The intended adaptation preserves the original button functionality. Confirm thi
 
 **What power source does the toy use?**
 
-The toy uses four AA batteries.
+The toy uses six AA batteries.
 
 ### Resources
 

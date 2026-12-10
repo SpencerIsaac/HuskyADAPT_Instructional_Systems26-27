@@ -21,7 +21,6 @@ Version no. and last updated
 **Link**: Link to purchase  
 **Name**: Official toy name  
 **Brand**: Brand  
-**UPC**: UPC  
 
 ### Toy features
 | Light | Sound | Motion |
