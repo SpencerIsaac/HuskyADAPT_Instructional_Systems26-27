@@ -1,9 +1,9 @@
 <!-- Phrased for SEO/AEO/GEO -->
-# How to Adapt Dice Roller
+# How to Adapt the Gikfun Automatic Dice Roller Cup
 
 <!-- AWESOME version no. and date -->
 <!-- How to number should go in style guide -->
-Version 1. Last updated on 24 November 2026.
+Version 1. Last updated on 9 December 2026.
 
 <!-- Many teams included alt text eyyy -->
 <p align = "center"> 
@@ -280,7 +280,7 @@ To prevent the audio jack cable from disconnecting when tugged, we recommend add
 
 *3.4: Tying the zip tie to the headphone jack cable. Photo courtesy of [Switch Adapted Toys](https://www.youtube.com/@switchedadaptedtoys)*
 
-> ✏️ **Note**: As an alternative, you can form a knot with the headphone jack cable on the inside of the toy.
+> ✏️ **Note**: As an alternative, you can form a knot with the headphone jack cable on the inside of the toy to serve as a stopper.
 
 ---
 
