@@ -345,7 +345,7 @@ To prevent the audio jack cable from disconnecting when tugged, we recommend add
 ### Step 3: Test the functionality of the toy by pressing on the switch once. 
 If the toy fails to activate, refer to [troubleshooting for failed toy activation](#what-do–I-do-if-the-toy-does-not-respond-after-adapting-it-and-pressing-the-adapted-switch) or revisit [Part 4: Soldering](#part-4-soldering). Check that there are no issues with the batteries and that the headphone jack cable is soldered securely to the original activation switch of the toy.
 
-<img src="assets/images/JPEG%20conversions/button_press_&_dice_6.jpeg" alt="Pressing the adapted switch to make sure it works" width="300"/>
+<img src="assets/images/JPEG%20conversions/button_test_9.jpeg" alt="Pressing the adapted switch to make sure it works" width="300"/>
 
 *5.3: Pressing the adapted switch to test functionality*
 
@@ -373,7 +373,7 @@ If the toy fails to activate, refer to [troubleshooting for failed toy activatio
 
 *5.5: Testing the original toy buttons to make sure they work*
 
-### Step 7: Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
+### Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
 
 <img src="assets/images/JPEG%20conversions/button_press_&_dice_6.jpeg" alt="Working switch adapted dice roller" width="300"/>
 
