@@ -1,9 +1,9 @@
 <!-- Phrased for SEO/AEO/GEO -->
-# How to Adapt Dice Roller
+# How to Adapt the Gikfun Automatic Dice Roller Cup
 
 <!-- AWESOME version no. and date -->
 <!-- How to number should go in style guide -->
-Version 1. Last updated on 24 November 2026.
+Version 1. Last updated on 9 December 2026.
 
 <!-- Many teams included alt text eyyy -->
 <p align = "center"> 
@@ -12,7 +12,7 @@ Version 1. Last updated on 24 November 2026.
 
 <!-- YMCV key intro info -->
 # Introduction
-* The dice roller is a toy with a spinner inside that rolls dice and is activated with a press of one of four buttons. It can be used for playing all sorts of games including table top roleplaying games like Dungeons and Dragons, board games like Monopoly, and strategy games like Mahjong, among others. 
+* The Gikfun Automatic Dice Roller Cup is a toy with a spinner inside of a domed cup that rolls dice and is activated with the press of any one of four buttons. It can be used for playing all sorts of games including table top roleplaying games like Dungeons and Dragons, board games like Monopoly, and strategy games like Mahjong, among others. 
 * This adaptation guide explains how to adapt the functionality of any of the four buttons used to make the dice roll, so that they can be activated with the press of an alternate switch. 
 
 <!-- KALM good standard inclusion -->
@@ -268,7 +268,10 @@ Leave enough cable inside the toy for the leads to reach the activation points w
 
 *3.3: Threading the headphone jack cable through the newly created hole*
 
-### Step 4: Ensure that the headphone jack cable doesn't get ripped out.
+### Step 4: Secure the headphone jack cable.
+
+> ✏️ **Note**: This step is optional and is meant to prevent the soldered leads from becoming disconnected when the headphone jack cable is tugged on.
+
 To prevent the audio jack cable from disconnecting when tugged, we recommend adding a zip tie and hot glue inside the toy as a stopper.
 
 1. Wrap a zip tie around the headphone jack cable on the inside of the toy, near the drilled hole.
@@ -279,6 +282,8 @@ To prevent the audio jack cable from disconnecting when tugged, we recommend add
 <img src="assets/images/zip_tie.png" alt="Image of zip tie" width=300>
 
 *3.4: Tying the zip tie to the headphone jack cable. Photo courtesy of [Switch Adapted Toys](https://www.youtube.com/@switchedadaptedtoys)*
+
+> ✏️ **Note**: As an alternative, you can form a knot with the headphone jack cable on the inside of the toy to serve as a stopper.
 
 ---
 
@@ -343,9 +348,9 @@ To prevent the audio jack cable from disconnecting when tugged, we recommend add
 ### Step 3: Test the functionality of the toy by pressing on the switch once. 
 If the toy fails to activate, refer to [troubleshooting for failed toy activation](#what-do–I-do-if-the-toy-does-not-respond-after-adapting-it-and-pressing-the-adapted-switch) or revisit [Part 4: Soldering](#part-4-soldering). Check that there are no issues with the batteries and that the headphone jack cable is soldered securely to the original activation switch of the toy.
 
-<img src="assets/images/JPEG%20conversions/completed_2.jpeg" alt="Testing original toy buttons to make sure they work" width="300"/>
+<img src="assets/images/JPEG%20conversions/button_test_9.jpeg" alt="Pressing the adapted switch to make sure it works" width="300"/>
 
-*5.3: Pressing the toy's original buttons to test functionality*
+*5.3: Pressing the adapted switch to test functionality*
 
 ***
 
@@ -367,13 +372,15 @@ If the toy fails to activate, refer to [troubleshooting for failed toy activatio
 
 > 💡 **Tip**: Ensure that the functionality of the toy is intact by pressing every button, one by one. If you run into any problems, refer to [troubleshooting for loss of toy’s original functions](#what-if-the-toys-original-functions-stop-working)
 
-***
+<img src="assets/images/JPEG%20conversions/completed_2.jpeg" alt="Testing original toy buttons to make sure they work" width="300" />
 
-### Step 7: Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
+*5.5: Testing the original toy buttons to make sure they work*
 
-<img src="assets/images/JPEG%20conversions/button_press_&_dice_6.jpeg" alt="Working switch adapted dice roller" width="300"/>
+### 🎊 Congratulations, you have successfully switch adapted the Automatic Dice Roller Cup with Dices for Adults Party Table Games EK1981!
 
-*5.5: The adapted dice roller*
+<img src="assets/images/JPEG%20conversions/completed_1.jpeg" alt="Working switch adapted dice roller" width="300"/>
+
+*5.6: The adapted dice roller*
 
 <!-- Completely new -->
 
