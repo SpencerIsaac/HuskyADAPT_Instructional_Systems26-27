@@ -12,7 +12,7 @@ Version 1. Last updated on 9 December 2026.
 
 <!-- YMCV key intro info -->
 # Introduction
-* The dice roller is a toy with a spinner inside that rolls dice and is activated with a press of one of four buttons. It can be used for playing all sorts of games including table top roleplaying games like Dungeons and Dragons, board games like Monopoly, and strategy games like Mahjong, among others. 
+* The Gikfun Automatic Dice Roller Cup is a toy with a spinner inside of a domed cup that rolls dice and is activated with the press of any one of four buttons. It can be used for playing all sorts of games including table top roleplaying games like Dungeons and Dragons, board games like Monopoly, and strategy games like Mahjong, among others. 
 * This adaptation guide explains how to adapt the functionality of any of the four buttons used to make the dice roll, so that they can be activated with the press of an alternate switch. 
 
 <!-- KALM good standard inclusion -->
