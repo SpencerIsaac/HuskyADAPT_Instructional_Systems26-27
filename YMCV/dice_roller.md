@@ -280,6 +280,8 @@ To prevent the audio jack cable from disconnecting when tugged, we recommend add
 
 *3.4: Tying the zip tie to the headphone jack cable. Photo courtesy of [Switch Adapted Toys](https://www.youtube.com/@switchedadaptedtoys)*
 
+> ✏️ **Note**: As an alternative, you can form a knot with the headphone jack cable on the inside of the toy.
+
 ---
 
 ## Part 4: Soldering
